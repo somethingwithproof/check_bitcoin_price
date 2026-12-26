@@ -353,7 +353,7 @@ Deze wijzigingen worden geleverd in 2.0.0.
 
 ## Lokalisatie
 
-CLI-hulp, validatiefouten en statusbeschrijvingen van de plugin ondersteunen 45 talen (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) met behulp van meegeleverde catalogi die via de stdlib worden geladen. De resolutie controleert achtereenvolgens `--lang`, `LC_ALL`, `LC_MESSAGES` en `LANG`, en valt terug op `en`. Nagios-statusvoorvoegsels (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) en prestatiegegevens blijven in alle talen ongewijzigd.
+CLI-hulp, validatiefouten en statusbeschrijvingen van de plugin ondersteunen 48 talen (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) met behulp van meegeleverde catalogi die via de stdlib worden geladen. De resolutie controleert achtereenvolgens `--lang`, `LC_ALL`, `LC_MESSAGES` en `LANG`, en valt terug op `en`. Nagios-statusvoorvoegsels (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) en prestatiegegevens blijven in alle talen ongewijzigd.
 
 ```bash
 check_bitcoin_price --lang de

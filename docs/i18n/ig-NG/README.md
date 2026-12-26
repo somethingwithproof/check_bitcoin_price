@@ -354,7 +354,7 @@ Mgbanwe ndị a na-abịa na 2.0.0.
 
 ## Nsụgharị Mpaghara
 
-Enyemaka CLI, njehie nkwenye, na nkọwa ọnọdụ ngwa mgbakwunye na-akwado asụsụ mpaghara 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) site n'iji katalọgụ etinyere n'ime ya nke stdlib na-ebunye. Nchọpụta asụsụ na-elele `--lang`, mgbe ahụ `LC_ALL`, `LC_MESSAGES`, na `LANG`, na-alaghachi na `en` ma ọ bụrụ na enweghị. Mmalite ọnọdụ Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) na data arụmọrụ anaghị agbanwe n'asụsụ mpaghara niile.
+Enyemaka CLI, njehie nkwenye, na nkọwa ọnọdụ ngwa mgbakwunye na-akwado asụsụ mpaghara 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) site n'iji katalọgụ etinyere n'ime ya nke stdlib na-ebunye. Nchọpụta asụsụ na-elele `--lang`, mgbe ahụ `LC_ALL`, `LC_MESSAGES`, na `LANG`, na-alaghachi na `en` ma ọ bụrụ na enweghị. Mmalite ọnọdụ Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) na data arụmọrụ anaghị agbanwe n'asụsụ mpaghara niile.
 
 ```bash
 check_bitcoin_price --lang de

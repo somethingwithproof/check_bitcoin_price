@@ -280,7 +280,7 @@ bitcoin_price=43521.00;30000:50000;25000:60000;0; request_time=0.125s;;;0; price
 
 ## የቋንቋ ድጋፍ
 
-የCLI እገዛ፣ የማረጋገጫ ስህተቶች እና የተሰኪ ሁኔታ መግለጫዎች በተካተቱ እና በstdlib በሚጫኑ ካታሎጎች 45 ቋንቋዎችን (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) ይደግፋሉ። የቋንቋ አፈታት መጀመሪያ `--lang`ን፣ ቀጥሎ `LC_ALL`፣ `LC_MESSAGES` እና `LANG`ን ይፈትሻል፤ ካልተገኘ ወደ `en` ይመለሳል። የNagios ሁኔታ ቅድመ-ቅጥያዎች (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) እና የአፈጻጸም ውሂብ በሁሉም ቋንቋዎች ሳይለወጡ ይቆያሉ።
+የCLI እገዛ፣ የማረጋገጫ ስህተቶች እና የተሰኪ ሁኔታ መግለጫዎች በተካተቱ እና በstdlib በሚጫኑ ካታሎጎች 48 ቋንቋዎችን (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) ይደግፋሉ። የቋንቋ አፈታት መጀመሪያ `--lang`ን፣ ቀጥሎ `LC_ALL`፣ `LC_MESSAGES` እና `LANG`ን ይፈትሻል፤ ካልተገኘ ወደ `en` ይመለሳል። የNagios ሁኔታ ቅድመ-ቅጥያዎች (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) እና የአፈጻጸም ውሂብ በሁሉም ቋንቋዎች ሳይለወጡ ይቆያሉ።
 
 ```bash
 check_bitcoin_price --lang de

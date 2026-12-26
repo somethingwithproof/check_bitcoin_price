@@ -355,7 +355,7 @@ Lezi zinguquko ziza ku-2.0.0.
 
 ## Ukwenza kube okwendawo
 
-Usizo lwe-CLI, amaphutha okuqinisekisa, kanye nezincazelo zesimo ze-plugin kusekela izilimi ezingu-45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) kusetshenziswa amakhathalogi ahlanganiswe alayishwa nge-stdlib. Ukuxazululwa kuhlola i-`--lang`, bese kuba yi-`LC_ALL`, `LC_MESSAGES`, kanye ne-`LANG`, kubuyele emuva ku-`en`. Iziqalo zesimo ze-Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) kanye nedatha yokusebenza kuhlala kungashintshile kuzo zonke izilimi.
+Usizo lwe-CLI, amaphutha okuqinisekisa, kanye nezincazelo zesimo ze-plugin kusekela izilimi ezingu-48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) kusetshenziswa amakhathalogi ahlanganiswe alayishwa nge-stdlib. Ukuxazululwa kuhlola i-`--lang`, bese kuba yi-`LC_ALL`, `LC_MESSAGES`, kanye ne-`LANG`, kubuyele emuva ku-`en`. Iziqalo zesimo ze-Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) kanye nedatha yokusebenza kuhlala kungashintshile kuzo zonke izilimi.
 
 ```bash
 check_bitcoin_price --lang de

@@ -355,7 +355,7 @@ Izi mpinduka zisohoka muri 2.0.0.
 
 ## Igenandimi
 
-Ubufasha bwa CLI, amakosa yo kugenzura, n'ibisobanuro by'imiterere y'umugereka bishyigikira indimi n'uturere 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) hakoreshejwe katalogi zihari zisomwa na stdlib. Guhitamo ururimi kugenzura `--lang`, hanyuma `LC_ALL`, `LC_MESSAGES`, na `LANG`, bitakunda hagasubirwa kuri `en`. Amagambo abanza y'imiterere ya Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) n'amakuru y'imikorere ntibihinduka mu ndimi zose.
+Ubufasha bwa CLI, amakosa yo kugenzura, n'ibisobanuro by'imiterere y'umugereka bishyigikira indimi n'uturere 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) hakoreshejwe katalogi zihari zisomwa na stdlib. Guhitamo ururimi kugenzura `--lang`, hanyuma `LC_ALL`, `LC_MESSAGES`, na `LANG`, bitakunda hagasubirwa kuri `en`. Amagambo abanza y'imiterere ya Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) n'amakuru y'imikorere ntibihinduka mu ndimi zose.
 
 ```bash
 check_bitcoin_price --lang de

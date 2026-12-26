@@ -354,7 +354,7 @@ Zmiany te wchodzą w skład wersji 2.0.0.
 
 ## Lokalizacja
 
-Pomoc CLI, błędy walidacji oraz opisy statusów wtyczki obsługują 45 ustawień regionalnych (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) przy użyciu wbudowanych katalogów ładowanych przez stdlib. Rozpoznawanie sprawdza kolejno `--lang`, następnie `LC_ALL`, `LC_MESSAGES` i `LANG`, z powrotem do `en`. Prefiksy statusów Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) oraz dane wydajnościowe pozostają niezmienione we wszystkich lokalizacjach.
+Pomoc CLI, błędy walidacji oraz opisy statusów wtyczki obsługują 48 ustawień regionalnych (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) przy użyciu wbudowanych katalogów ładowanych przez stdlib. Rozpoznawanie sprawdza kolejno `--lang`, następnie `LC_ALL`, `LC_MESSAGES` i `LANG`, z powrotem do `en`. Prefiksy statusów Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) oraz dane wydajnościowe pozostają niezmienione we wszystkich lokalizacjach.
 
 ```bash
 check_bitcoin_price --lang de

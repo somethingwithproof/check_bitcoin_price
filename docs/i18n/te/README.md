@@ -341,7 +341,7 @@ UNIX టైమ్‌స్టాంప్ సెకన్ల కోసం `bitco
 
 ## లోకలైజేషన్
 
-బండిల్ చేయబడిన stdlib-లోడెడ్ కేటలాగ్‌లను ఉపయోగించి CLI సహాయం, ధృవీకరణ లోపాలు మరియు ప్లగ్ఇన్ స్థితి వివరణలు 45 లోకేల్‌లకు (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) మద్దతు ఇస్తాయి. రిజల్యూషన్ `--lang`, ఆపై `LC_ALL`, `LC_MESSAGES`, మరియు `LANG` ని తనిఖీ చేసి, `en` కి ఫాల్‌బ్యాక్ అవుతుంది. Nagios స్థితి ప్రిఫిక్స్‌లు (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) మరియు పనితీరు డేటా అన్ని లోకేల్‌లలో మారకుండా ఉంటాయి.
+బండిల్ చేయబడిన stdlib-లోడెడ్ కేటలాగ్‌లను ఉపయోగించి CLI సహాయం, ధృవీకరణ లోపాలు మరియు ప్లగ్ఇన్ స్థితి వివరణలు 48 లోకేల్‌లకు (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) మద్దతు ఇస్తాయి. రిజల్యూషన్ `--lang`, ఆపై `LC_ALL`, `LC_MESSAGES`, మరియు `LANG` ని తనిఖీ చేసి, `en` కి ఫాల్‌బ్యాక్ అవుతుంది. Nagios స్థితి ప్రిఫిక్స్‌లు (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) మరియు పనితీరు డేటా అన్ని లోకేల్‌లలో మారకుండా ఉంటాయి.
 
 ```bash
 check_bitcoin_price --lang de

@@ -344,7 +344,7 @@ Bu değişiklikler 2.0.0 sürümünde sunulmuştur.
 
 ## Yerelleştirme
 
-CLI yardımı, doğrulama hataları ve eklenti durum açıklamaları, paketlenmiş stdlib yüklü kataloglar kullanarak 45 yerel ayarı (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) destekler. Çözümleme `--lang`, ardından `LC_ALL`, `LC_MESSAGES` ve `LANG` değişkenlerini kontrol eder ve `en` diline geri döner. Nagios durum önekleri (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) ve performans verileri tüm yerel ayarlarda değişmeden kalır.
+CLI yardımı, doğrulama hataları ve eklenti durum açıklamaları, paketlenmiş stdlib yüklü kataloglar kullanarak 48 yerel ayarı (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) destekler. Çözümleme `--lang`, ardından `LC_ALL`, `LC_MESSAGES` ve `LANG` değişkenlerini kontrol eder ve `en` diline geri döner. Nagios durum önekleri (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) ve performans verileri tüm yerel ayarlarda değişmeden kalır.
 
 ```bash
 check_bitcoin_price --lang de

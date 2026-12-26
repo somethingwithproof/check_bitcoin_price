@@ -322,7 +322,7 @@ bitcoin_price=43521.00;30000:50000;25000:60000;0; request_time=0.125s;;;0; price
 
 ## بومی‌سازی
 
-راهنمای خط فرمان، خطاهای اعتبارسنجی و توضیحات وضعیت افزونه از ۴۵ زبان (`en`، `de`، `es`، `fr`، `it`، `pt-BR`، `nl`، `ru`، `uk`، `ja`، `ko`، `zh-CN`، `zh-TW`، `ar`، `hi`، `pl`، `tr`، `sv`، `vi`، `id`، `af-ZA`، `am-ET`، `ar-EG`، `ar-MA`، `fr-MA`، `fr-SN`، `ha-NG`، `ig-NG`، `mg-MG`، `rw-RW`، `so-SO`، `sw-KE`، `xh-ZA`، `yo-NG`، `zu-ZA`، `bn`، `fa`، `he`، `mr`، `ta`، `te`، `th`، `ur`، `ms`، `fil`) با استفاده از کاتالوگ‌های همراه بسته که از طریق کتابخانه استاندارد بارگذاری می‌شوند، پشتیبانی می‌کنند. انتخاب زبان ابتدا `--lang`، سپس `LC_ALL`، `LC_MESSAGES` و `LANG` را بررسی می‌کند و در صورت نبود به `en` برمی‌گردد. پیشوندهای وضعیت Nagios (`OK`، `WARNING`، `CRITICAL`، `UNKNOWN`) و داده‌های کارایی در همه زبان‌ها بدون تغییر باقی می‌مانند.
+راهنمای خط فرمان، خطاهای اعتبارسنجی و توضیحات وضعیت افزونه از ۴۸ زبان (`en`، `de`، `es`، `fr`، `it`، `pt-BR`، `nl`، `ru`، `uk`، `ja`، `ko`، `zh-CN`، `zh-TW`، `ar`، `hi`، `pl`، `tr`، `sv`، `vi`، `id`، `af-ZA`، `am-ET`، `ar-EG`، `ar-MA`، `fr-MA`، `fr-SN`، `ha-NG`، `ig-NG`، `mg-MG`، `rw-RW`، `so-SO`، `sw-KE`، `xh-ZA`، `yo-NG`، `zu-ZA`، `bn`، `fa`، `he`، `mr`، `ta`، `te`، `th`، `ur`، `ms`، `fil`، `bs`، `hr`، `sr`) با استفاده از کاتالوگ‌های همراه بسته که از طریق کتابخانه استاندارد بارگذاری می‌شوند، پشتیبانی می‌کنند. انتخاب زبان ابتدا `--lang`، سپس `LC_ALL`، `LC_MESSAGES` و `LANG` را بررسی می‌کند و در صورت نبود به `en` برمی‌گردد. پیشوندهای وضعیت Nagios (`OK`، `WARNING`، `CRITICAL`، `UNKNOWN`) و داده‌های کارایی در همه زبان‌ها بدون تغییر باقی می‌مانند.
 
 ```bash
 check_bitcoin_price --lang de

@@ -319,7 +319,7 @@ bitcoin_price=43521.00;30000:50000;25000:60000;0; request_time=0.125s;;;0; price
 
 ## الترجمة واللغات
 
-مساعدة سطر الأوامر، أخطاء التحقق، وأوصاف حالة الإضافة كيدعمو 45 لغة (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) باستعمال كتالوجات مدمجة كتحمّل عبر المكتبة القياسية. اختيار اللغة كيقلب فـ `--lang`، ومن بعد `LC_ALL`، `LC_MESSAGES`، و `LANG`، وكيرجع لـ `en` افتراضياً. بادئات حالة Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) وبيانات الأداء كيبقاو نفسهم فجميع اللغات.
+مساعدة سطر الأوامر، أخطاء التحقق، وأوصاف حالة الإضافة كيدعمو 48 لغة (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) باستعمال كتالوجات مدمجة كتحمّل عبر المكتبة القياسية. اختيار اللغة كيقلب فـ `--lang`، ومن بعد `LC_ALL`، `LC_MESSAGES`، و `LANG`، وكيرجع لـ `en` افتراضياً. بادئات حالة Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) وبيانات الأداء كيبقاو نفسهم فجميع اللغات.
 
 ```bash
 check_bitcoin_price --lang de

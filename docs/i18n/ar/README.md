@@ -349,7 +349,7 @@ bitcoin_price=43521.00;30000:50000;25000:60000;0; request_time=0.125s;;;0; price
 
 ## التوطين
 
-تدعم تعليمات سطر الأوامر وأخطاء التحقق من الصحة وأوصاف حالة الإضافة 45 لغة وإعداداً محلياً (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) باستخدام كتالوجات مدمجة محملة عبر المكتبة القياسية. يتحقق حل اللغة من `--lang`، ثم `LC_ALL` و`LC_MESSAGES` و`LANG`، مع الرجوع إلى `en` عند التعذر. تظل بادئات حالة Nagios (`OK` و`WARNING` و`CRITICAL` و`UNKNOWN`) وبيانات الأداء دون تغيير عبر جميع اللغات.
+تدعم تعليمات سطر الأوامر وأخطاء التحقق من الصحة وأوصاف حالة الإضافة 48 لغة وإعداداً محلياً (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) باستخدام كتالوجات مدمجة محملة عبر المكتبة القياسية. يتحقق حل اللغة من `--lang`، ثم `LC_ALL` و`LC_MESSAGES` و`LANG`، مع الرجوع إلى `en` عند التعذر. تظل بادئات حالة Nagios (`OK` و`WARNING` و`CRITICAL` و`UNKNOWN`) وبيانات الأداء دون تغيير عبر جميع اللغات.
 
 ```bash
 check_bitcoin_price --lang de

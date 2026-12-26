@@ -280,7 +280,7 @@ bitcoin_price=43521.00;30000:50000;25000:60000;0; request_time=0.125s;;;0; price
 
 ## 本地化
 
-CLI 帮助信息、参数校验错误及插件状态描述通过内置的、由标准库加载的语言目录支持 45 种语言区域（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`）。语言解析顺序依次检查 `--lang`、`LC_ALL`、`LC_MESSAGES` 和 `LANG`，最终回退至 `en`。在所有语言区域中，Nagios 状态前缀（`OK`、`WARNING`、`CRITICAL`、`UNKNOWN`）以及性能数据均保持不变。
+CLI 帮助信息、参数校验错误及插件状态描述通过内置的、由标准库加载的语言目录支持 48 种语言区域（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`、`bs`、`hr`、`sr`）。语言解析顺序依次检查 `--lang`、`LC_ALL`、`LC_MESSAGES` 和 `LANG`，最终回退至 `en`。在所有语言区域中，Nagios 状态前缀（`OK`、`WARNING`、`CRITICAL`、`UNKNOWN`）以及性能数据均保持不变。
 
 ```bash
 check_bitcoin_price --lang de

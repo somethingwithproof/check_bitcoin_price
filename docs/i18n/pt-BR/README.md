@@ -355,7 +355,7 @@ Estas alterações são incluídas na versão 2.0.0.
 
 ## Localização
 
-A ajuda da CLI, os erros de validação e as descrições de status do plugin oferecem suporte a 45 localidades (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) usando catálogos empacotados carregados pela biblioteca padrão. A resolução verifica `--lang`, depois `LC_ALL`, `LC_MESSAGES` e `LANG`, recorrendo a `en` como fallback. Os prefixos de status do Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) e os dados de desempenho permanecem inalterados em todas as localidades.
+A ajuda da CLI, os erros de validação e as descrições de status do plugin oferecem suporte a 48 localidades (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) usando catálogos empacotados carregados pela biblioteca padrão. A resolução verifica `--lang`, depois `LC_ALL`, `LC_MESSAGES` e `LANG`, recorrendo a `en` como fallback. Os prefixos de status do Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) e os dados de desempenho permanecem inalterados em todas as localidades.
 
 ```bash
 check_bitcoin_price --lang de

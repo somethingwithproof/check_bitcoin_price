@@ -290,7 +290,7 @@ Isbeddelladan waxay ku jiraan nooca 2.0.0.
 
 ## Deegaamaynta Luqadaha
 
-Caawinta CLI, ciladaha xaqiijinta, iyo sharaxaadda xaaladda ku-xirku waxay taageeraan 45 luqadood (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) iyaga oo adeegsanaya kaydad lagu raray maktabadda caadiga ah (stdlib). Go'aaminta luqaddu waxay hubisaa `--lang`, ka dibna `LC_ALL`, `LC_MESSAGES`, iyo `LANG`, iyada oo ugu dambayn ku laabata `en`. Horgalayaasha xaaladda Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) iyo xogta waxqabadku isma beddelaan dhammaan luqadaha.
+Caawinta CLI, ciladaha xaqiijinta, iyo sharaxaadda xaaladda ku-xirku waxay taageeraan 48 luqadood (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) iyaga oo adeegsanaya kaydad lagu raray maktabadda caadiga ah (stdlib). Go'aaminta luqaddu waxay hubisaa `--lang`, ka dibna `LC_ALL`, `LC_MESSAGES`, iyo `LANG`, iyada oo ugu dambayn ku laabata `en`. Horgalayaasha xaaladda Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) iyo xogta waxqabadku isma beddelaan dhammaan luqadaha.
 
 ```bash
 check_bitcoin_price --lang de
