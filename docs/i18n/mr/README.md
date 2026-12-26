@@ -351,7 +351,7 @@ UNIX टाइमस्टॅम्प सेकंदांसाठी `bitcoi
 
 ## स्थानिकीकरण
 
-CLI मदत, पडताळणी त्रुटी आणि प्लगइन स्थिती वर्णने बंडल केलेल्या stdlib-लोड केलेल्या कॅटलॉगचा वापर करून 45 लोकेल्स (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) समर्थित करतात. निराकरण प्रथम `--lang`, नंतर `LC_ALL`, `LC_MESSAGES`, आणि `LANG` तपासते, आणि शेवटी `en` वर परत येते. Nagios स्थिती उपसर्ग (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) आणि कामगिरी डेटा सर्व लोकेल्समध्ये अपरिवर्तित राहतात.
+CLI मदत, पडताळणी त्रुटी आणि प्लगइन स्थिती वर्णने बंडल केलेल्या stdlib-लोड केलेल्या कॅटलॉगचा वापर करून 48 लोकेल्स (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) समर्थित करतात. निराकरण प्रथम `--lang`, नंतर `LC_ALL`, `LC_MESSAGES`, आणि `LANG` तपासते, आणि शेवटी `en` वर परत येते. Nagios स्थिती उपसर्ग (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) आणि कामगिरी डेटा सर्व लोकेल्समध्ये अपरिवर्तित राहतात.
 
 ```bash
 check_bitcoin_price --lang de

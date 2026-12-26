@@ -354,7 +354,7 @@ Mabadiliko haya yanakuja katika 2.0.0.
 
 ## Ujanibishaji
 
-Usaidizi wa CLI, hitilafu za uthibitishaji, na maelezo ya hali ya programu-jalizi yanasaidia lugha 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) kwa kutumia katalogi zilizojumuishwa zinazopakiwa na stdlib. Uchaguzi hukagua `--lang`, kisha `LC_ALL`, `LC_MESSAGES`, na `LANG`, na kurejea kwenye `en`. Viambishi awali vya hali ya Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) na data ya utendakazi hubaki bila kubadilika katika lugha zote.
+Usaidizi wa CLI, hitilafu za uthibitishaji, na maelezo ya hali ya programu-jalizi yanasaidia lugha 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) kwa kutumia katalogi zilizojumuishwa zinazopakiwa na stdlib. Uchaguzi hukagua `--lang`, kisha `LC_ALL`, `LC_MESSAGES`, na `LANG`, na kurejea kwenye `en`. Viambishi awali vya hali ya Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) na data ya utendakazi hubaki bila kubadilika katika lugha zote.
 
 ```bash
 check_bitcoin_price --lang de

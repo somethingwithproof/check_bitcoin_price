@@ -354,7 +354,7 @@ Diese Änderungen sind in 2.0.0 enthalten.
 
 ## Lokalisierung
 
-CLI-Hilfe, Validierungsfehler und Plugin-Statusbeschreibungen unterstützen 45 Gebietsschemata (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) über gebündelte, per stdlib geladene Kataloge. Die Auflösung prüft `--lang`, dann `LC_ALL`, `LC_MESSAGES` und `LANG`, mit Fallback auf `en`. Nagios-Statuspräfixe (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) und Leistungsdaten bleiben in allen Gebietsschemata unverändert.
+CLI-Hilfe, Validierungsfehler und Plugin-Statusbeschreibungen unterstützen 48 Gebietsschemata (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) über gebündelte, per stdlib geladene Kataloge. Die Auflösung prüft `--lang`, dann `LC_ALL`, `LC_MESSAGES` und `LANG`, mit Fallback auf `en`. Nagios-Statuspräfixe (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) und Leistungsdaten bleiben in allen Gebietsschemata unverändert.
 
 ```bash
 check_bitcoin_price --lang de

@@ -278,7 +278,7 @@ bitcoin_price=43521.00;30000:50000;25000:60000;0; request_time=0.125s;;;0; price
 
 ## ローカライズ
 
-CLI のヘルプ、バリデーションエラー、およびプラグインのステータス説明は、同梱の標準ライブラリ読み込みカタログを使用して 45 ロケール（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`）に対応しています。ロケールの解決は `--lang`、`LC_ALL`、`LC_MESSAGES`、`LANG` の順で確認し、該当がない場合は `en` にフォールバックします。Nagios のステータス接頭辞（`OK`、`WARNING`、`CRITICAL`、`UNKNOWN`）およびパフォーマンスデータはすべてのロケールで変更されません。
+CLI のヘルプ、バリデーションエラー、およびプラグインのステータス説明は、同梱の標準ライブラリ読み込みカタログを使用して 48 ロケール（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`、`bs`、`hr`、`sr`）に対応しています。ロケールの解決は `--lang`、`LC_ALL`、`LC_MESSAGES`、`LANG` の順で確認し、該当がない場合は `en` にフォールバックします。Nagios のステータス接頭辞（`OK`、`WARNING`、`CRITICAL`、`UNKNOWN`）およびパフォーマンスデータはすべてのロケールで変更されません。
 
 ```bash
 check_bitcoin_price --lang de

@@ -287,7 +287,7 @@ Endpoint แบบกำหนดเองต้องใช้โครงส�
 
 ## การรองรับหลายภาษา (Localization)
 
-วิธีใช้บน CLI ข้อผิดพลาดในการตรวจสอบความถูกต้อง และคำอธิบายสถานะของปลั๊กอินรองรับ 45 ภาษา (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) โดยใช้แค็ตตาล็อกที่รวมมาในตัวซึ่งโหลดผ่าน stdlib ลำดับการเลือกภาษาจะตรวจสอบ `--lang` จากนั้นจึงตรวจสอบ `LC_ALL`, `LC_MESSAGES` และ `LANG` โดยใช้ `en` เป็นค่าสำรอง ส่วนคำนำหน้าสถานะของ Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) และข้อมูลประสิทธิภาพจะยังคงเดิมในทุกภาษา
+วิธีใช้บน CLI ข้อผิดพลาดในการตรวจสอบความถูกต้อง และคำอธิบายสถานะของปลั๊กอินรองรับ 48 ภาษา (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) โดยใช้แค็ตตาล็อกที่รวมมาในตัวซึ่งโหลดผ่าน stdlib ลำดับการเลือกภาษาจะตรวจสอบ `--lang` จากนั้นจึงตรวจสอบ `LC_ALL`, `LC_MESSAGES` และ `LANG` โดยใช้ `en` เป็นค่าสำรอง ส่วนคำนำหน้าสถานะของ Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) และข้อมูลประสิทธิภาพจะยังคงเดิมในทุกภาษา
 
 ```bash
 check_bitcoin_price --lang de

@@ -280,7 +280,7 @@ bitcoin_price=43521.00;30000:50000;25000:60000;0; request_time=0.125s;;;0; price
 
 ## 在地化
 
-CLI 說明訊息、驗證錯誤及外掛程式狀態說明支援 45 種語系（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`），使用隨附並透過標準函式庫載入的語系目錄。語系解析依序檢查 `--lang`、`LC_ALL`、`LC_MESSAGES` 與 `LANG`，並於無符合項目時退回 `en`。Nagios 狀態前綴（`OK`、`WARNING`、`CRITICAL`、`UNKNOWN`）及效能資料在所有語系中皆保持不變。
+CLI 說明訊息、驗證錯誤及外掛程式狀態說明支援 48 種語系（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`、`bs`、`hr`、`sr`），使用隨附並透過標準函式庫載入的語系目錄。語系解析依序檢查 `--lang`、`LC_ALL`、`LC_MESSAGES` 與 `LANG`，並於無符合項目時退回 `en`。Nagios 狀態前綴（`OK`、`WARNING`、`CRITICAL`、`UNKNOWN`）及效能資料在所有語系中皆保持不變。
 
 ```bash
 check_bitcoin_price --lang de

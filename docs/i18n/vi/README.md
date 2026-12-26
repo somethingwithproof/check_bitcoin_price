@@ -355,7 +355,7 @@ Những thay đổi này có trong phiên bản 2.0.0.
 
 ## Bản địa hóa
 
-Trợ giúp CLI, lỗi xác thực và mô tả trạng thái plugin hỗ trợ 45 ngôn ngữ địa phương (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) bằng các danh mục nạp qua thư viện chuẩn đi kèm. Thứ tự phân giải kiểm tra `--lang`, sau đó đến `LC_ALL`, `LC_MESSAGES` và `LANG`, rồi quay về `en`. Tiền tố trạng thái Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) và dữ liệu hiệu suất giữ nguyên trên tất cả các ngôn ngữ.
+Trợ giúp CLI, lỗi xác thực và mô tả trạng thái plugin hỗ trợ 48 ngôn ngữ địa phương (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) bằng các danh mục nạp qua thư viện chuẩn đi kèm. Thứ tự phân giải kiểm tra `--lang`, sau đó đến `LC_ALL`, `LC_MESSAGES` và `LANG`, rồi quay về `en`. Tiền tố trạng thái Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) và dữ liệu hiệu suất giữ nguyên trên tất cả các ngôn ngữ.
 
 ```bash
 check_bitcoin_price --lang de

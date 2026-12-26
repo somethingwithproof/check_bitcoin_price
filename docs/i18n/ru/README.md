@@ -280,7 +280,7 @@ bitcoin_price=43521.00;30000:50000;25000:60000;0; request_time=0.125s;;;0; price
 
 ## Локализация
 
-Справка CLI, ошибки валидации и описания статусов плагина поддерживают 45 локалей (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) с помощью встроенных каталогов, загружаемых стандартной библиотекой. Выбор локали проверяет `--lang`, затем `LC_ALL`, `LC_MESSAGES` и `LANG`, с откатом к `en`. Префиксы статусов Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) и данные производительности остаются неизменными во всех локалях.
+Справка CLI, ошибки валидации и описания статусов плагина поддерживают 48 локалей (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) с помощью встроенных каталогов, загружаемых стандартной библиотекой. Выбор локали проверяет `--lang`, затем `LC_ALL`, `LC_MESSAGES` и `LANG`, с откатом к `en`. Префиксы статусов Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) и данные производительности остаются неизменными во всех локалях.
 
 ```bash
 check_bitcoin_price --lang de

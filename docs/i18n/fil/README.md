@@ -354,7 +354,7 @@ Ipinapadala ang mga pagbabagong ito sa 2.0.0.
 
 ## Lokalisasyon
 
-Sinusuportahan ng tulong sa CLI, mga validation error, at mga paglalarawan ng status ng plugin ang 45 locale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) gamit ang mga naka-bundle na catalog na ni-load ng stdlib. Sinusuri ng resolution ang `--lang`, pagkatapos ay ang `LC_ALL`, `LC_MESSAGES`, at `LANG`, at bumabalik sa `en` kung wala. Ang mga Nagios status prefix (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) at performance data ay nananatiling hindi nagbabago sa lahat ng locale.
+Sinusuportahan ng tulong sa CLI, mga validation error, at mga paglalarawan ng status ng plugin ang 48 locale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) gamit ang mga naka-bundle na catalog na ni-load ng stdlib. Sinusuri ng resolution ang `--lang`, pagkatapos ay ang `LC_ALL`, `LC_MESSAGES`, at `LANG`, at bumabalik sa `en` kung wala. Ang mga Nagios status prefix (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) at performance data ay nananatiling hindi nagbabago sa lahat ng locale.
 
 ```bash
 check_bitcoin_price --lang de

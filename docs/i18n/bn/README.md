@@ -344,7 +344,7 @@ UNIX টাইমস্ট্যাম্প সেকেন্ডের জন�
 
 ## স্থানীয়করণ
 
-CLI সহায়তা, যাচাইকরণ ত্রুটি এবং প্লাগইন স্ট্যাটাস বিবরণ বান্ডেল করা stdlib-লোডেড ক্যাটালগ ব্যবহার করে 45টি লোকেল (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) সমর্থন করে। রেজোলিউশন প্রথমে `--lang`, তারপর `LC_ALL`, `LC_MESSAGES` এবং `LANG` পরীক্ষা করে এবং না পেলে `en`-এ ফিরে যায়। Nagios স্ট্যাটাস প্রিফিক্স (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) এবং পারফরম্যান্স ডেটা সব লোকেলে অপরিবর্তিত থাকে।
+CLI সহায়তা, যাচাইকরণ ত্রুটি এবং প্লাগইন স্ট্যাটাস বিবরণ বান্ডেল করা stdlib-লোডেড ক্যাটালগ ব্যবহার করে 48টি লোকেল (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) সমর্থন করে। রেজোলিউশন প্রথমে `--lang`, তারপর `LC_ALL`, `LC_MESSAGES` এবং `LANG` পরীক্ষা করে এবং না পেলে `en`-এ ফিরে যায়। Nagios স্ট্যাটাস প্রিফিক্স (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) এবং পারফরম্যান্স ডেটা সব লোকেলে অপরিবর্তিত থাকে।
 
 ```bash
 check_bitcoin_price --lang de

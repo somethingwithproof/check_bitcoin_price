@@ -353,7 +353,7 @@ Perubahan ini disertakan dalam 2.0.0.
 
 ## Penyetempatan
 
-Bantuan CLI, ralat pengesahan, dan keterangan status pemalam menyokong 45 lokal (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) menggunakan katalog tergabung yang dimuatkan oleh stdlib. Peleraian menyemak `--lang`, kemudian `LC_ALL`, `LC_MESSAGES`, dan `LANG`, dengan sandaran kepada `en`. Awalan status Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) dan data prestasi kekal tidak berubah merentas semua lokal.
+Bantuan CLI, ralat pengesahan, dan keterangan status pemalam menyokong 48 lokal (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) menggunakan katalog tergabung yang dimuatkan oleh stdlib. Peleraian menyemak `--lang`, kemudian `LC_ALL`, `LC_MESSAGES`, dan `LANG`, dengan sandaran kepada `en`. Awalan status Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) dan data prestasi kekal tidak berubah merentas semua lokal.
 
 ```bash
 check_bitcoin_price --lang de

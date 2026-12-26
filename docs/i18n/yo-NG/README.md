@@ -288,7 +288,7 @@ Dátà ìṣiṣẹ́ iye owó ní àwọn àkàwé ìkìlọ̀/eléwu tí a ṣ
 
 ## Ìtúmọ̀ Èdè Àdúgbò
 
-Ìrànlọ́wọ́ CLI, àwọn àṣìṣe ìfìdímúlẹ̀, àti àwọn àpèjúwe ipò àfikún ń ṣe àtìlẹ́yìn fún àwọn èdè àdúgbò 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) nípa lílo àwọn àkójọ èdè tí a kó pọ̀ tí stdlib ń gbé sókè. Ìpinnu èdè máa ń ṣàyẹ̀wò `--lang`, lẹ́yìn náà `LC_ALL`, `LC_MESSAGES`, àti `LANG`, tí ó sì ń padà sí `en`. Àwọn ìṣáájú ipò Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) àti dátà ìṣiṣẹ́ kò yí padà káàkiri gbogbo àwọn èdè àdúgbò.
+Ìrànlọ́wọ́ CLI, àwọn àṣìṣe ìfìdímúlẹ̀, àti àwọn àpèjúwe ipò àfikún ń ṣe àtìlẹ́yìn fún àwọn èdè àdúgbò 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) nípa lílo àwọn àkójọ èdè tí a kó pọ̀ tí stdlib ń gbé sókè. Ìpinnu èdè máa ń ṣàyẹ̀wò `--lang`, lẹ́yìn náà `LC_ALL`, `LC_MESSAGES`, àti `LANG`, tí ó sì ń padà sí `en`. Àwọn ìṣáájú ipò Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) àti dátà ìṣiṣẹ́ kò yí padà káàkiri gbogbo àwọn èdè àdúgbò.
 
 ```bash
 check_bitcoin_price --lang de

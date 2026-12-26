@@ -351,7 +351,7 @@ UNIX ٹائم اسٹیمپ سیکنڈز کے لیے `bitcoin.last_updated_at`، 
 
 ## لوکلائزیشن
 
-CLI مدد، توثیقی خرابیاں، اور پلگ ان اسٹیٹس کی تفصیلات بنڈل شدہ stdlib-loaded کیٹلاگز کا استعمال کرتے ہوئے 45 لوکیلز (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) کی معاونت کرتی ہیں۔ ریزولوشن `--lang`، پھر `LC_ALL`، `LC_MESSAGES`، اور `LANG` کو چیک کرتی ہے، اور آخر میں `en` پر واپس آتی ہے۔ Nagios اسٹیٹس پریفکسز (`OK`، `WARNING`، `CRITICAL`، `UNKNOWN`) اور کارکردگی کا ڈیٹا تمام لوکیلز میں برقرار رہتے ہیں۔
+CLI مدد، توثیقی خرابیاں، اور پلگ ان اسٹیٹس کی تفصیلات بنڈل شدہ stdlib-loaded کیٹلاگز کا استعمال کرتے ہوئے 48 لوکیلز (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) کی معاونت کرتی ہیں۔ ریزولوشن `--lang`، پھر `LC_ALL`، `LC_MESSAGES`، اور `LANG` کو چیک کرتی ہے، اور آخر میں `en` پر واپس آتی ہے۔ Nagios اسٹیٹس پریفکسز (`OK`، `WARNING`، `CRITICAL`، `UNKNOWN`) اور کارکردگی کا ڈیٹا تمام لوکیلز میں برقرار رہتے ہیں۔
 
 ```bash
 check_bitcoin_price --lang de

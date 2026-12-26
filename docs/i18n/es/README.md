@@ -287,7 +287,7 @@ Estos cambios se incluyen en la versión 2.0.0.
 
 ## Localización
 
-La ayuda de la línea de comandos, los errores de validación y las descripciones de estado del plugin admiten 45 configuraciones regionales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) mediante catálogos integrados cargados con la biblioteca estándar. La resolución comprueba `--lang`, luego `LC_ALL`, `LC_MESSAGES` y `LANG`, con respaldo en `en`. Los prefijos de estado de Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) y los datos de rendimiento permanecen sin cambios en todas las configuraciones regionales.
+La ayuda de la línea de comandos, los errores de validación y las descripciones de estado del plugin admiten 48 configuraciones regionales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) mediante catálogos integrados cargados con la biblioteca estándar. La resolución comprueba `--lang`, luego `LC_ALL`, `LC_MESSAGES` y `LANG`, con respaldo en `en`. Los prefijos de estado de Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) y los datos de rendimiento permanecen sin cambios en todas las configuraciones regionales.
 
 ```bash
 check_bitcoin_price --lang de

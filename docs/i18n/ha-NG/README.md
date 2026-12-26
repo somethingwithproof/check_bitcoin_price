@@ -353,7 +353,7 @@ Waɗannan canje-canjen suna zuwa a cikin 2.0.0.
 
 ## Fassarar Harsuna
 
-Taimakon CLI, kurakuran tabbatarwa, da bayanan matsayin ƙarin manhaja suna goyon bayan harsuna da yankuna 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) ta amfani da kundin fassara da aka haɗa waɗanda ake ɗorawa da stdlib. Zaɓin harshe yana duba `--lang`, sannan `LC_ALL`, `LC_MESSAGES`, da `LANG`, tare da komawa ga `en` idan ba a same su ba. Kalmomin farko na matsayin Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) da bayanan aiki ba sa canzawa a dukkan harsuna.
+Taimakon CLI, kurakuran tabbatarwa, da bayanan matsayin ƙarin manhaja suna goyon bayan harsuna da yankuna 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) ta amfani da kundin fassara da aka haɗa waɗanda ake ɗorawa da stdlib. Zaɓin harshe yana duba `--lang`, sannan `LC_ALL`, `LC_MESSAGES`, da `LANG`, tare da komawa ga `en` idan ba a same su ba. Kalmomin farko na matsayin Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) da bayanan aiki ba sa canzawa a dukkan harsuna.
 
 ```bash
 check_bitcoin_price --lang de

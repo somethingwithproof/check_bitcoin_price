@@ -354,7 +354,7 @@ Olu tshintsho luza kwi-2.0.0.
 
 ## Iilwimi noGuqulelo
 
-Uncedo lwe-CLI, iimpazamo zokuqinisekisa, kunye neenkcazelo zemo yeplagini zixhasa iilwimi ezingama-45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) kusetyenziswa iikhathalogu ezifakwe ngaphakathi ezilayishwa nge-stdlib. Ukukhethwa kolwimi kuhlolisisa u-`--lang`, emva koko u-`LC_ALL`, `LC_MESSAGES`, kunye no-`LANG`, kubuyele ku-`en` xa zingekho. Iziqalo zemo ze-Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) kunye nedatha yokusebenza zihlala zingatshintshanga kuzo zonke iilwimi.
+Uncedo lwe-CLI, iimpazamo zokuqinisekisa, kunye neenkcazelo zemo yeplagini zixhasa iilwimi ezingama-48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) kusetyenziswa iikhathalogu ezifakwe ngaphakathi ezilayishwa nge-stdlib. Ukukhethwa kolwimi kuhlolisisa u-`--lang`, emva koko u-`LC_ALL`, `LC_MESSAGES`, kunye no-`LANG`, kubuyele ku-`en` xa zingekho. Iziqalo zemo ze-Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) kunye nedatha yokusebenza zihlala zingatshintshanga kuzo zonke iilwimi.
 
 ```bash
 check_bitcoin_price --lang de

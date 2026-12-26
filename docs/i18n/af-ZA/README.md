@@ -355,7 +355,7 @@ Hierdie veranderinge word in 2.0.0 vrygestel.
 
 ## Lokalisering
 
-CLI-hulp, validasiefoute en inpropstatusbeskrywings ondersteun 45 lokale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) met behulp van gebundelde katalogusse wat deur die standaardbiblioteek gelaai word. Oplossing gaan `--lang` na, dan `LC_ALL`, `LC_MESSAGES` en `LANG`, en val terug na `en`. Nagios-statusvoorvoegsels (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) en werkverrigtingsdata bly onveranderd oor alle lokale heen.
+CLI-hulp, validasiefoute en inpropstatusbeskrywings ondersteun 48 lokale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) met behulp van gebundelde katalogusse wat deur die standaardbiblioteek gelaai word. Oplossing gaan `--lang` na, dan `LC_ALL`, `LC_MESSAGES` en `LANG`, en val terug na `en`. Nagios-statusvoorvoegsels (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) en werkverrigtingsdata bly onveranderd oor alle lokale heen.
 
 ```bash
 check_bitcoin_price --lang de

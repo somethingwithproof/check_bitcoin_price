@@ -353,7 +353,7 @@ UNIX 타임스탬프(초)는 `bitcoin.last_updated_at`, 부호 있는 일일 변
 
 ## 다국어 지원
 
-CLI 도움말, 유효성 검사 오류 및 플러그인 상태 설명은 표준 라이브러리로 로드되는 내장 카탈로그를 사용하여 45개 로캘(`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`)을 지원합니다. 로캘 결정은 `--lang`을 먼저 확인하고, 이어서 `LC_ALL`, `LC_MESSAGES`, `LANG` 순으로 확인하며, 기본값은 `en`입니다. Nagios 상태 접두사(`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`)와 성능 데이터는 모든 로캘에서 동일하게 유지됩니다.
+CLI 도움말, 유효성 검사 오류 및 플러그인 상태 설명은 표준 라이브러리로 로드되는 내장 카탈로그를 사용하여 48개 로캘(`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`)을 지원합니다. 로캘 결정은 `--lang`을 먼저 확인하고, 이어서 `LC_ALL`, `LC_MESSAGES`, `LANG` 순으로 확인하며, 기본값은 `en`입니다. Nagios 상태 접두사(`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`)와 성능 데이터는 모든 로캘에서 동일하게 유지됩니다.
 
 ```bash
 check_bitcoin_price --lang de

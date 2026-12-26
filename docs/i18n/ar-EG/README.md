@@ -288,7 +288,7 @@ bitcoin_price=43521.00;30000:50000;25000:60000;0; request_time=0.125s;;;0; price
 
 ## الترجمة والتوطين (Localization)
 
-مساعدة سطر الأوامر، وأخطاء التحقق، ووصف حالة الإضافة بيدعموا 45 لغة ومنطقة (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) باستخدام كتالوجات مدمجة بتتحمل بمكتبة Python القياسية (stdlib). تحديد اللغة بيبص الأول على `--lang`، وبعدها `LC_ALL` و`LC_MESSAGES` و`LANG`، ولو مفيش حاجة منهم بيرجع لـ `en`. بادئات حالة Nagios (`OK` و`WARNING` و`CRITICAL` و`UNKNOWN`) وبيانات الأداء بتفضل ثابتة من غير تغيير في كل اللغات.
+مساعدة سطر الأوامر، وأخطاء التحقق، ووصف حالة الإضافة بيدعموا 48 لغة ومنطقة (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) باستخدام كتالوجات مدمجة بتتحمل بمكتبة Python القياسية (stdlib). تحديد اللغة بيبص الأول على `--lang`، وبعدها `LC_ALL` و`LC_MESSAGES` و`LANG`، ولو مفيش حاجة منهم بيرجع لـ `en`. بادئات حالة Nagios (`OK` و`WARNING` و`CRITICAL` و`UNKNOWN`) وبيانات الأداء بتفضل ثابتة من غير تغيير في كل اللغات.
 
 ```bash
 check_bitcoin_price --lang de
